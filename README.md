@@ -7,7 +7,7 @@
 
 ```python
 about_me = {
-  "Occupation" : "Research Associate @ Viscous Labs, also software dev",
+  "Occupation" : "Research Associate @ Viscous Labs",
   "Languages" : "Python, LaTeX"
   "Interests" : "traveling, learning, bible"
 }
